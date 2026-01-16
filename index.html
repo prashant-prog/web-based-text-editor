@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Based Text Editor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div>
+                    <h1>Text Editor</h1>
+                    <p class="subtitle">Create, edit, and save your text files</p>
+                </div>
+                <div class="theme-toggle-wrapper">
+                    <label for="darkModeToggle" class="theme-toggle-label" aria-label="Toggle dark mode">
+                        <input type="checkbox" id="darkModeToggle" class="theme-toggle-input">
+                        <span class="theme-toggle-slider">
+                            <span class="theme-toggle-icon">🌙</span>
+                            <span class="theme-toggle-icon">🌞</span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+        </header>
+
+        <div class="toolbar">
+            <button id="newFileBtn" class="btn btn-primary">New File</button>
+            <label for="uploadFile" class="btn btn-secondary">
+                Upload File
+                <input type="file" id="uploadFile" accept=".txt" style="display: none;">
+            </label>
+            <button id="downloadBtn" class="btn btn-success">Download / Save</button>
+        </div>
+
+        <div class="editor-container">
+            <textarea id="textEditor" placeholder="Start typing or upload a file to begin editing..."></textarea>
+        </div>
+
+        <div class="file-info">
+            <span id="fileName">No file loaded</span>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Prashant Sharma. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
